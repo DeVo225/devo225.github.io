@@ -24,7 +24,7 @@ export const GOLF_IMAGES = [
 ];
 
 // Spotify embed - replace track ID with your preferred track
-export const SPOTIFY_TRACK_ID = "3FYDqY5BRtx3IVSaiQZSze"; // Anri - 悲しみがとまらない
+export const SPOTIFY_TRACK_ID = "1iUPor4IVSkCX5C781v8hZ";
 
 export const loaderAnimation = [
   ".loader",
