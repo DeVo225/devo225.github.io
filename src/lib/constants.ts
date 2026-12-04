@@ -24,7 +24,7 @@ export const GOLF_IMAGES = [
 ];
 
 // Spotify embed - replace track ID with your preferred track
-export const SPOTIFY_TRACK_ID = "2DAZakhs7RRCoM6pvLpUEz";
+export const SPOTIFY_TRACK_ID = "1Sxzii6u7A5xFtdkOhm1jP";
 
 export const loaderAnimation = [
   ".loader",
